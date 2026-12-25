@@ -4,9 +4,7 @@ An interactive Streamlit dashboard that looks at what drives restaurant ratings 
 **9,359 rated restaurants in Bangalore**. You can filter by area, format, rating, price,
 online ordering and table booking, and every chart and KPI updates to match.
 
-**Live app:** YOUR_LIVE_LINK_HERE
-
-![Dashboard screenshot](docs/dashboard.png)
+**Live app:** https://zomato-dashboard-kdvwfo2fexpv5eppazfzyx.streamlit.app/
 
 ## Key business insights
 
@@ -83,8 +81,6 @@ streamlit run zomato.py
 
 The same "Does price buy a better rating?" view, rebuilt in Power BI. Its numbers match
 the Streamlit app exactly.
-
-![Power BI report page](powerbi/zomato_overview.png)
 
 The [`powerbi/`](powerbi/) folder has everything needed to rebuild it: a Power Query
 script that loads the data from this repo, the DAX measures, a matching theme, and build
