@@ -127,12 +127,4 @@ The Streamlit app hides any bar based on fewer than 20 restaurants, so it leaves
 ≤ ₹300 table-booking bar. To do the same in Power BI, add a visual-level filter on that
 chart: **Restaurant Count is greater than or equal to 20**.
 
-## Saving
 
-- **Desktop:** save the file as `powerbi/zomato_overview.pbix` and commit it.
-- **Web:** the report is saved in your Power BI workspace, not in this repo. Export it with
-  **File → Export → PDF**, or take a screenshot, and commit that as
-  `powerbi/zomato_overview.png`.
-
-Either way, add a screenshot of the page to the main README so visitors without Power BI
-can see it.
